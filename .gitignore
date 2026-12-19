@@ -1,0 +1,12 @@
+# Compiled executables
+*.exe
+a.out
+
+# Object files
+*.o
+
+# Assembly files
+*.s
+
+# IDE settings
+.vscode/
