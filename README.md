@@ -11,17 +11,6 @@ This repository contains my practice programs, classwork, assignments, and proje
 - **3_Assignments** – Assignment solutions.
 - **4_Projects** – C programming projects.
 
-## Topics Covered
-
-- C Fundamentals
-- Arrays and Strings
-- Pointers
-- Functions and Recursion
-- Structures and Unions
-- Bitwise Operators
-- File Handling
-- Data Structures and Algorithms
-
 ## Purpose
 
 To maintain and track my progress in C programming using Git and GitHub.
